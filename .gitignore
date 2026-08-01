@@ -9,7 +9,7 @@ node_modules/
 frontend/dist/
 
 # Environment
-.env
+
 
 # Generated data
 vector_store/
